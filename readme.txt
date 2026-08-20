@@ -4,7 +4,7 @@ Tags: smtp, mail, email
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -28,6 +28,8 @@ Please double-check your SMTP host, port, encryption, and credentials.
 Also ensure your server can connect to the SMTP server (firewall settings, port availability, etc.).
 
 == Changelog ==
+= 1.0.1 - 2026.08.20 =
+* Confirmed compatibility with WordPress 7.1.
+
 = 1.0.0 =
 * Initial release
-* Confirmed compatibility with WordPress 7.1.

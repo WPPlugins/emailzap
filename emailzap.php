@@ -2,12 +2,12 @@
 /**
  * Plugin Name:     EmailZap
  * Description:     A simple SMTP mail plugin for WordPress. Configure your SMTP server securely and send emails reliably.
- * Version:         1.0.0
+ * Version:         1.0.1
  * Author:          grooveline
  * Author URI:      https://inexio.jp
  * Text Domain:     emailzap
  * Requires at least: 6.2
- * Tested up to:    6.8
+ * Tested up to:    7.1
  * Requires PHP:    7.4
  * License:         GPL-2.0+
  * License URI:     https://www.gnu.org/licenses/gpl-2.0.html
