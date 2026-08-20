@@ -1,0 +1,92 @@
+# Copyright (C) 2025 grooveline
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: EmailZap 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/emailzap\n"
+"Last-Translator: TAKAHIRO <t.tanaka@inexio.jp>\n"
+"Language-Team: inexio <dev@inexio.jp>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-07-18T01:15:15+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: emailzap\n"
+
+#. Plugin Name of the plugin
+#: emailzap.php
+msgid "EmailZap"
+msgstr ""
+
+#. Description of the plugin
+#: emailzap.php
+msgid "A simple SMTP mail plugin for WordPress. Configure your SMTP server securely and send emails reliably."
+msgstr ""
+
+#. Author of the plugin
+#: emailzap.php
+msgid "grooveline"
+msgstr ""
+
+#. Author URI of the plugin
+#: emailzap.php
+msgid "https://inexio.jp"
+msgstr ""
+
+#: emailzap.php:50
+#: emailzap.php:143
+msgid "EmailZap SMTP Settings"
+msgstr ""
+
+#: emailzap.php:51
+msgid "EmailZap SMTP"
+msgstr ""
+
+#: emailzap.php:63
+msgid "SMTP Server Settings"
+msgstr ""
+
+#: emailzap.php:69
+msgid "SMTP Host"
+msgstr ""
+
+#: emailzap.php:70
+msgid "SMTP Port"
+msgstr ""
+
+#: emailzap.php:71
+msgid "Encryption Method"
+msgstr ""
+
+#: emailzap.php:72
+msgid "Enable Authentication"
+msgstr ""
+
+#: emailzap.php:73
+msgid "Username"
+msgstr ""
+
+#: emailzap.php:74
+msgid "Password"
+msgstr ""
+
+#: emailzap.php:116
+msgid "None"
+msgstr ""
+
+#: emailzap.php:117
+msgid "SSL"
+msgstr ""
+
+#: emailzap.php:118
+msgid "TLS"
+msgstr ""
+
+#: emailzap.php:125
+msgid "Enabled"
+msgstr ""
+
+#: emailzap.php:126
+msgid "Disabled"
+msgstr ""
