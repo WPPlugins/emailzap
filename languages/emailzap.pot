@@ -1,15 +1,15 @@
-# Copyright (C) 2025 grooveline
-# This file is distributed under the GPLv2 or later.
+# Copyright (C) 2026 grooveline
+# This file is distributed under the GPL-2.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: EmailZap 1.0.0\n"
+"Project-Id-Version: EmailZap 1.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/emailzap\n"
-"Last-Translator: TAKAHIRO <t.tanaka@inexio.jp>\n"
-"Language-Team: inexio <dev@inexio.jp>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2025-07-18T01:15:15+00:00\n"
+"POT-Creation-Date: 2026-12-11T04:24:33+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: emailzap\n"
@@ -34,59 +34,79 @@ msgstr ""
 msgid "https://inexio.jp"
 msgstr ""
 
-#: emailzap.php:50
-#: emailzap.php:143
+#: emailzap.php:192
+#: emailzap.php:332
 msgid "EmailZap SMTP Settings"
 msgstr ""
 
-#: emailzap.php:51
+#: emailzap.php:193
 msgid "EmailZap SMTP"
 msgstr ""
 
-#: emailzap.php:63
+#: emailzap.php:205
 msgid "SMTP Server Settings"
 msgstr ""
 
-#: emailzap.php:69
+#: emailzap.php:211
 msgid "SMTP Host"
 msgstr ""
 
-#: emailzap.php:70
+#: emailzap.php:212
 msgid "SMTP Port"
 msgstr ""
 
-#: emailzap.php:71
+#: emailzap.php:213
 msgid "Encryption Method"
 msgstr ""
 
-#: emailzap.php:72
+#: emailzap.php:214
 msgid "Enable Authentication"
 msgstr ""
 
-#: emailzap.php:73
+#: emailzap.php:215
 msgid "Username"
 msgstr ""
 
-#: emailzap.php:74
+#: emailzap.php:216
 msgid "Password"
 msgstr ""
 
-#: emailzap.php:116
+#: emailzap.php:267
+msgid "The password could not be encrypted, so it was not changed."
+msgstr ""
+
+#: emailzap.php:287
 msgid "None"
 msgstr ""
 
-#: emailzap.php:117
+#: emailzap.php:288
 msgid "SSL"
 msgstr ""
 
-#: emailzap.php:118
+#: emailzap.php:289
 msgid "TLS"
 msgstr ""
 
-#: emailzap.php:125
+#: emailzap.php:296
 msgid "Enabled"
 msgstr ""
 
-#: emailzap.php:126
+#: emailzap.php:297
 msgid "Disabled"
+msgstr ""
+
+#: emailzap.php:318
+msgid "No password is saved."
+msgstr ""
+
+#: emailzap.php:322
+msgid "A password is saved. Leave this field blank to keep it."
+msgstr ""
+
+#: emailzap.php:323
+msgid "Delete the saved password"
+msgstr ""
+
+#: emailzap.php:350
+msgid "The saved SMTP password could not be decrypted. This happens when the security keys in wp-config.php (AUTH_SALT) have changed. Please enter the password again."
 msgstr ""
